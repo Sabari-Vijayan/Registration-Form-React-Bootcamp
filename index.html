@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+
+<html>
+
+  <head>
+
+    <link rel="stylesheet" href="./styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chilanka&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  </head>
+
+  <body>
+
+    <header>
+      <nav>
+        <a>
+          <img src="./Spite.svg" alt="logo spite">
+          
+        </a>
+
+        <ul>
+          <li>
+            <a href="./">Home</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+    
+      <div class="register-event-poster">
+        
+        <img id="img-container" src="./person.png" >
+
+
+
+      </div>
+
+      <div class="main-content">
+
+        <h1>
+          Register an event!
+        </h1>
+    
+        <form>
+
+          <label for="clubname">Which club?*</label>
+          <input type="text" name="clubname" required placeholder="TinkerHub">
+
+          <label for="eventname">Name of the event*</label>
+          <input type="text" name="eventname" required placeholder="Code-a-pookalam">
+
+          <label for="eventdesc">Event description(max: 150 words)</label>
+          <input type="textarea" name="eventdesc">
+
+          <span>
+ 
+            <div class="span-form">
+              <label for="eventtype">Event type*</label>
+              <input type="text" name="eventtype" required placeholder="online" required>
+            </div>
+ 
+            <div class="span-form">
+              <label for="participants">Expected no of participants</label>
+              <input type="range" min="10" max="150" value="40" name="participants">
+            </div>
+
+          </span>
+
+          <label for="eventvenue">Where is the venue?*</label>
+          <input type="text" placeholder="CS 111" required>
+
+          <label for="eventtime">When is this happening?*</label>
+          <input type="datetime-local" name="eventtime" required>
+
+          <label for="hostno">Contact no of host*</label>
+          <input type="tel" pattern="[0-9]{10}" required>
+
+          <label for="volunteerno">Contact no of volunteer*</label>
+          <input type="tel" pattern="[0-9]{10}" required>
+
+          <input id="submit-btn" type="submit" value="Register!">
+
+        </form>
+
+      </div>
+
+    </main>
+
+    <footer>
+    </footer>
+
+  </body>
+
+</html>
